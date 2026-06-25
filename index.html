@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agencia Digital PRO | Catálogo</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="cursor-glow" id="cursorGlow"></div>
+    <button id="themeToggle" class="theme-btn" title="Cambiar Tema"><i class="fas fa-moon"></i></button>
+
+    <button class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></button>
+    <div class="overlay" id="overlay"></div>
+
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon"><i class="fas fa-rocket"></i></div>
+            <h2>Agencia Digital</h2>
+        </div>
+        <nav class="scroll-nav">
+            <button class="nav-btn active" data-target="inicio"><i class="fas fa-home"></i> Inicio</button>
+            <p class="nav-label">SERVICIOS DE VENTA RÁPIDA</p>
+            <button class="nav-btn" data-target="tarjetas"><i class="fas fa-id-card"></i> Tarjetas Digitales</button>
+            <button class="nav-btn" data-target="curriculums"><i class="fas fa-file-alt"></i> Currículums Web</button>
+            <button class="nav-btn" data-target="menus"><i class="fas fa-qrcode"></i> Menús QR</button>
+            <button class="nav-btn" data-target="invitaciones"><i class="fas fa-envelope-open-text"></i> Invitaciones</button>
+            
+            <p class="nav-label">SOLUCIONES EMPRESARIALES</p>
+            <button class="nav-btn" data-target="tiendas"><i class="fas fa-shopping-bag"></i> Tiendas WhatsApp</button>
+            <button class="nav-btn" data-target="citas"><i class="fas fa-calendar-check"></i> Agendamiento</button>
+            <button class="nav-btn" data-target="landing"><i class="fas fa-laptop-code"></i> Landing Pages</button>
+            <button class="nav-btn" data-target="webs"><i class="fas fa-globe"></i> Páginas Web Enteras</button>
+            
+            <p class="nav-label">SISTEMAS AVANZADOS</p>
+            <button class="nav-btn" data-target="bots"><i class="fas fa-robot"></i> Bots & Automatización</button>
+            <button class="nav-btn" data-target="desarrollo"><i class="fas fa-code"></i> Desarrollo a Medida</button>
+        </nav>
+        <div class="pricing-badge">
+            <div class="pulse-ring"></div>
+            <p>Planes desde</p>
+            <h3>L. 300</h3>
+        </div>
+    </aside>
+
+    <main class="content">
+        
+        <!-- INICIO -->
+        <section id="inicio" class="tab-content active">
+            <div class="hero-banner">
+                <div class="hero-text">
+                    <span class="badge-pro">Soluciones 2026</span>
+                    <h1>Digitalizamos tu negocio para que <span>vendas más</span>.</h1>
+                    <p>Catálogo interactivo de servicios. Selecciona una categoría en el menú para ver nuestras demos en vivo.</p>
+                </div>
+                <div class="hero-graphics">
+                    <div class="floating-element el-1"><i class="fas fa-rocket"></i></div>
+                    <div class="floating-element el-2"><i class="fas fa-shopping-cart"></i></div>
+                    <div class="floating-element el-3"><i class="fas fa-robot"></i></div>
+                </div>
+            </div>
+
+            <!-- NUEVA SECCIÓN DE CÓMO FUNCIONA -->
+            <div class="customization-block">
+                <h2><i class="fas fa-paint-roller" style="color: var(--primary);"></i> 100% Personalizable a tu Marca</h2>
+                <p class="customization-desc">Todas las demostraciones de este catálogo son solo ejemplos base. Cuando adquieres un servicio, nosotros lo adaptamos completamente a la identidad visual de tu empresa.</p>
+                
+                <div class="customization-grid">
+                    <div class="customization-card card-blue">
+                        <h4><i class="fas fa-palette"></i> Colores y Estilos</h4>
+                        <p>Ajustamos toda la paleta de colores para que coincida exactamente con tu logotipo.</p>
+                    </div>
+                    <div class="customization-card card-green">
+                        <h4><i class="fas fa-images"></i> Tus Fotografías</h4>
+                        <p>Reemplazamos todos los ejemplos con fotos reales de tus productos o equipo de trabajo.</p>
+                    </div>
+                    <div class="customization-card card-pink">
+                        <h4><i class="fas fa-cogs"></i> Funciones a Medida</h4>
+                        <p>Agregamos o quitamos botones, enlaces de WhatsApp, mapas y redes sociales según necesites.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TARJETAS DIGITALES -->
+        <section id="tarjetas" class="tab-content">
+            <header class="section-header">
+                <h1>Tarjetas de Presentación Digitales</h1>
+                <p>Más de 10 estilos disponibles. Destaca en tus reuniones.</p>
+            </header>
+            <div class="grid-catalog">
+                <a href="ejemplos/tarjeta-barberia/index.html" class="product-card js-tilt">
+                    <div class="preview glass-preview"><i class="fas fa-user-circle fa-3x"></i><div class="line"></div></div>
+                    <div class="info"><h3>Estilo Glassmorphism</h3><p>Diseño premium transparente.</p><span class="tag">Ver Demo en Vivo</span></div>
+                </a>
+                <a href="ejemplos/tarjeta-minimalista/index.html" class="product-card js-tilt">
+                    <div class="preview minimal-preview"><i class="fas fa-circle fa-3x"></i><div class="line dark"></div></div>
+                    <div class="info"><h3>Estilo Corporativo</h3><p>Limpio y profesional.</p><span class="tag">Ver Demo en Vivo</span></div>
+                </a>
+                <a href="ejemplos/tarjeta-dark/index.html" class="product-card js-tilt">
+                    <div class="preview" style="background: #1e1e1e; color: #fff;"><i class="fas fa-moon fa-3x"></i></div>
+                    <div class="info"><h3>Dark Mode Elegante</h3><p>Diseño nocturno de alto contraste.</p><span class="tag">Ver Demo en Vivo</span></div>
+                </a>
+                <a href="ejemplos/tarjeta-profesional/index.html" class="product-card js-tilt">
+                    <div class="preview" style="background: #e2e8f0; color:#334155;"><i class="fas fa-briefcase fa-3x"></i></div>
+                    <div class="info"><h3>Perfil Profesional + CV</h3><p>Ideal para buscar empleo o freelancers.</p><span class="tag">Ver Demo en Vivo</span></div>
+                </a>
+                <a href="ejemplos/tarjeta-creativa/index.html" class="product-card js-tilt">
+                    <div class="preview" style="background: linear-gradient(45deg, #ff9a9e, #fecfef);"><i class="fas fa-paint-brush fa-3x"></i></div>
+                    <div class="info"><h3>Creativo / Artistas</h3><p>Colores vibrantes y asimétricos.</p><span class="tag">Ver Demo en Vivo</span></div>
+                </a>
+            </div>
+        </section>
+
+        <!-- CURRICULUMS -->
+        <section id="curriculums" class="tab-content">
+            <header class="section-header">
+                <h1>Currículums Interactivos (Web)</h1>
+                <p>Destaca en tus entrevistas con un CV moderno online.</p>
+            </header>
+            <div class="grid-catalog">
+                <a href="ejemplos/cv-interactivo/index.html" class="product-card js-tilt">
+                    <div class="preview" style="background: linear-gradient(135deg, #f8fafc, #cbd5e1); color:#0f172a;"><i class="fas fa-file-invoice fa-3x"></i></div>
+                    <div class="info"><h3>CV Interactivo Moderno</h3><p>Con línea de tiempo y habilidades.</p><span class="tag">Ver Demo en Vivo</span></div>
+                </a>
+            </div>
+        </section>
+
+        <!-- MENÚS QR -->
+        <section id="menus" class="tab-content">
+            <header class="section-header">
+                <h1>Menús Digitales QR</h1>
+            </header>
+            <div class="grid-catalog">
+                <a href="ejemplos/menu-qr/index.html" class="product-card js-tilt">
+                    <div class="preview menu-preview"><i class="fas fa-hamburger fa-3x bounce-anim"></i><div class="line"></div></div>
+                    <div class="info"><h3>Menú Categorizado Básico</h3><p>Ideal para restaurantes pequeños.</p><span class="tag">Ver Demo en Vivo</span></div>
+                </a>
+                <a href="ejemplos/menu-fotos/index.html" class="product-card js-tilt">
+                    <div class="preview" style="background: #27272a; color:#fbbf24;"><i class="fas fa-images fa-3x"></i></div>
+                    <div class="info"><h3>Menú con Fotos</h3><p>Menú visual con galería.</p><span class="tag">Ver Demo en Vivo</span></div>
+                </a>
+                <a href="ejemplos/menu-idiomas/index.html" class="product-card js-tilt">
+                    <div class="preview" style="background: #0284c7; color:white;"><i class="fas fa-language fa-3x"></i></div>
+                    <div class="info"><h3>Menú Multi-idioma</h3><p>Inglés y Español automático.</p><span class="tag">Ver Demo en Vivo</span></div>
+                </a>
+            </div>
+        </section>
+
+        <!-- INVITACIONES -->
+        <section id="invitaciones" class="tab-content">
+            <header class="section-header">
+                <h1>Invitaciones Digitales</h1>
+                <p>Sorprende a tus invitados con invitaciones animadas.</p>
+            </header>
+            <div class="grid-catalog">
+                <a href="ejemplos/invitacion-digital/index.html" class="product-card js-tilt">
+                    <div class="preview invite-preview"><i class="fas fa-ring fa-3x"></i></div>
+                    <div class="info"><h3>Invitación de Bodas</h3><p>Con cuenta regresiva y mapa.</p><span class="tag">Ver Demo en Vivo</span></div>
+                </a>
+                <a href="ejemplos/invitacion-xv/index.html" class="product-card js-tilt">
+                    <div class="preview" style="background: #fce7f3; color:#db2777;"><i class="fas fa-birthday-cake fa-3x"></i></div>
+                    <div class="info"><h3>XV Años y Cumpleaños</h3><p>Diseño festivo interactivo.</p><span class="tag">Ver Demo en Vivo</span></div>
+                </a>
+                <a href="ejemplos/invitacion-corporativa/index.html" class="product-card js-tilt">
+                    <div class="preview" style="background: #f1f5f9; color:#475569;"><i class="fas fa-briefcase fa-3x"></i></div>
+                    <div class="info"><h3>Eventos Corporativos</h3><p>Registro formal de asistencia.</p><span class="tag">Ver Demo en Vivo</span></div>
+                </a>
+            </div>
+        </section>
+
+        <!-- TIENDAS WHATSAPP -->
+        <section id="tiendas" class="tab-content">
+            <header class="section-header">
+                <h1>Tiendas Online (WhatsApp)</h1>
+                <p>Tus clientes agregan al carrito y el pedido te llega por mensaje.</p>
+            </header>
+            <div class="grid-catalog">
+                <a href="ejemplos/tienda-whatsapp/index.html" class="product-card js-tilt">
+                    <div class="preview tienda-preview"><i class="fas fa-store fa-3x"></i><i class="fab fa-whatsapp whatsapp-float"></i></div>
+                    <div class="info"><h3>Catálogo Tienda WhatsApp</h3><p>Carrito de compras simple.</p><span class="tag">Ver Demo en Vivo</span></div>
+                </a>
+                <a href="ejemplos/tienda-boutique/index.html" class="product-card js-tilt">
+                    <div class="preview" style="background: #1e293b; color:#fff;"><i class="fas fa-tshirt fa-3x"></i></div>
+                    <div class="info"><h3>Boutique de Ropa</h3><p>Selector de tallas y colores.</p><span class="tag">Ver Demo en Vivo</span></div>
+                </a>
+            </div>
+        </section>
+
+        <!-- SISTEMA DE CITAS -->
+        <section id="citas" class="tab-content">
+            <header class="section-header">
+                <h1>Sistemas de Agendamiento</h1>
+            </header>
+            <div class="grid-catalog">
+                <a href="ejemplos/sistema-citas/index.html" class="product-card js-tilt">
+                    <div class="preview cita-preview"><i class="far fa-calendar-alt fa-3x"></i></div>
+                    <div class="info"><h3>Calendario Médico/Salón</h3><p>Selección de fecha y hora.</p><span class="tag">Ver Demo en Vivo</span></div>
+                </a>
+                <a href="ejemplos/citas-pago/index.html" class="product-card js-tilt">
+                    <div class="preview" style="background: #4f46e5; color:white;"><i class="fas fa-credit-card fa-3x"></i></div>
+                    <div class="info"><h3>Citas con Pago Previo</h3><p>Integra simulación de cobro.</p><span class="tag">Ver Demo en Vivo</span></div>
+                </a>
+            </div>
+        </section>
+
+        <!-- LANDING PAGES -->
+        <section id="landing" class="tab-content">
+            <header class="section-header">
+                <h1>Landing Pages de Alta Conversión</h1>
+            </header>
+            <div class="grid-catalog">
+                <a href="ejemplos/landing-whatsapp/index.html" class="product-card js-tilt">
+                    <div class="preview landing-preview"><div class="hero-block"></div><div class="btn-block"></div></div>
+                    <div class="info"><h3>Embudo a WhatsApp</h3><p>Ideal para servicios locales.</p><span class="tag">Ver Demo en Vivo</span></div>
+                </a>
+            </div>
+        </section>
+
+        <!-- WEBS ENTERAS Y CATALOGOS -->
+        <section id="webs" class="tab-content">
+            <header class="section-header">
+                <h1>Páginas Web y Catálogos Completos</h1>
+                <p>Sitios web profesionales con múltiples pestañas y catálogos masivos.</p>
+            </header>
+            <div class="grid-catalog">
+                <a href="ejemplos/sitio-corporativo/index.html" class="product-card js-tilt">
+                    <div class="preview" style="background: #0f172a; color:#fff;"><i class="fas fa-building fa-3x"></i></div>
+                    <div class="info"><h3>Página Corporativa Completa</h3><p>Múltiples pestañas (Inicio, Nosotros, Servicios).</p><span class="tag">Ver Demo en Vivo</span></div>
+                </a>
+                <a href="ejemplos/catalogo-completo/index.html" class="product-card js-tilt">
+                    <div class="preview" style="background: #f1f5f9; color:#0284c7;"><i class="fas fa-book-open fa-3x"></i></div>
+                    <div class="info"><h3>Catálogo Multiproducto</h3><p>Para negocios con cientos de artículos.</p><span class="tag">Ver Demo en Vivo</span></div>
+                </a>
+                <a href="#" class="product-card js-tilt" style="pointer-events: none; opacity:0.8;">
+                    <div class="preview" style="background: linear-gradient(135deg, #10b981, #34d399); color:#fff;"><i class="fas fa-newspaper fa-3x"></i></div>
+                    <div class="info"><h3>Blog / Portal de Noticias</h3><p>Gestor de artículos y publicaciones.</p><span class="tag">Próximamente</span></div>
+                </a>
+            </div>
+        </section>
+
+        <!-- BOTS -->
+        <section id="bots" class="tab-content">
+            <header class="section-header">
+                <h1>Automatizaciones y Chatbots IA</h1>
+            </header>
+            <div class="grid-catalog">
+                <a href="ejemplos/chatbot-ui/index.html" class="product-card js-tilt">
+                    <div class="preview bot-preview"><i class="fas fa-comments fa-3x"></i></div>
+                    <div class="info"><h3>Widget Chatbot</h3><p>Respuestas automáticas.</p><span class="tag">Ver Demo en Vivo</span></div>
+                </a>
+                <a href="ejemplos/scripts-info/index.html" class="product-card js-tilt">
+                    <div class="preview script-preview"><i class="fas fa-file-excel fa-3x"></i></div>
+                    <div class="info"><h3>Scripts de Datos</h3><p>Ahorro de horas manuales.</p><span class="tag">Ver Demo en Vivo</span></div>
+                </a>
+            </div>
+        </section>
+
+        <!-- DESARROLLO WEB CUSTOM -->
+        <section id="desarrollo" class="tab-content">
+            <header class="section-header">
+                <h1>Desarrollo Web a Medida</h1>
+                <p>Maquetas visuales de sistemas a gran escala (Frontend Simulation).</p>
+            </header>
+            <div class="grid-catalog">
+                <a href="ejemplos/webapp-crm/index.html" class="product-card js-tilt">
+                    <div class="preview" style="background: #0f172a; color:#38bdf8;"><i class="fas fa-chart-line fa-3x"></i></div>
+                    <div class="info"><h3>Web App (Dashboard)</h3><p>Simulación de Panel Administrativo.</p><span class="tag">Ver Demo en Vivo</span></div>
+                </a>
+                <a href="ejemplos/ecommerce-avanzado/index.html" class="product-card js-tilt">
+                    <div class="preview" style="background: #fff; color:#e11d48;"><i class="fas fa-shopping-cart fa-3x"></i></div>
+                    <div class="info"><h3>E-Commerce Avanzado</h3><p>Simulación de tienda completa.</p><span class="tag">Ver Demo en Vivo</span></div>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <div class="bg-gradient-1"></div><div class="bg-gradient-2"></div>
+    <script src="script.js"></script>
+</body>
+</html>

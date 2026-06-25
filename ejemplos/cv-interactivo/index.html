@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Interactivo Premium</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        body { background: #f0f2f5; color: #1e293b; display: flex; justify-content: center; padding: 50px 20px; }
+        
+        .cv-wrapper { display: flex; max-width: 1100px; width: 100%; background: white; border-radius: 30px; box-shadow: 0 25px 50px rgba(0,0,0,0.05); overflow: hidden;}
+        
+        /* Left Column */
+        .sidebar { width: 350px; background: linear-gradient(135deg, #0f172a, #1e293b); color: white; padding: 50px 40px; position: relative; overflow: hidden;}
+        .sidebar::before { content: ''; position: absolute; top: -50px; right: -50px; width: 200px; height: 200px; background: rgba(56,189,248,0.2); border-radius: 50%; filter: blur(30px);}
+        .avatar-box { position: relative; width: 180px; height: 180px; margin: 0 auto 30px; border-radius: 50%; padding: 5px; background: linear-gradient(135deg, #38bdf8, #818cf8); box-shadow: 0 10px 25px rgba(56,189,248,0.3);}
+        .avatar { width: 100%; height: 100%; background: #fff; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-size: 70px; color: #0f172a;}
+        .name { font-size: 32px; font-weight: 700; text-align: center; margin-bottom: 5px; line-height: 1.1;}
+        .role { color: #38bdf8; text-align: center; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; font-size: 14px; margin-bottom: 40px;}
+        
+        .contact-list { display: flex; flex-direction: column; gap: 20px;}
+        .contact-item { display: flex; align-items: center; gap: 15px; font-size: 15px; color: #cbd5e1; transition: 0.3s;}
+        .contact-item:hover { color: white; transform: translateX(5px);}
+        .icon-box { width: 40px; height: 40px; background: rgba(255,255,255,0.1); border-radius: 10px; display: flex; justify-content: center; align-items: center; color: #38bdf8;}
+        
+        /* Right Column */
+        .main { flex: 1; padding: 60px 50px; background: #fff;}
+        .section-header { font-size: 24px; font-weight: 700; color: #0f172a; margin-bottom: 30px; display: flex; align-items: center; gap: 15px;}
+        .section-header::after { content: ''; flex: 1; height: 2px; background: #f1f5f9; margin-left: 10px;}
+        .section-header i { color: #38bdf8; background: #f0f9ff; padding: 12px; border-radius: 12px;}
+
+        /* Timeline */
+        .timeline { position: relative; padding-left: 30px; margin-bottom: 50px;}
+        .timeline::before { content: ''; position: absolute; left: 0; top: 0; height: 100%; width: 2px; background: #e2e8f0; }
+        .time-item { position: relative; margin-bottom: 30px; transition: 0.3s;}
+        .time-item:hover { transform: translateX(10px);}
+        .time-item::before { content: ''; position: absolute; left: -36px; top: 5px; width: 14px; height: 14px; background: white; border: 3px solid #38bdf8; border-radius: 50%; box-shadow: 0 0 10px rgba(56,189,248,0.5);}
+        .time-item h4 { font-size: 20px; color: #0f172a;}
+        .time-item .meta { color: #38bdf8; font-weight: 600; font-size: 14px; margin-bottom: 10px;}
+        .time-item p { color: #64748b; font-size: 15px; line-height: 1.7;}
+
+        /* Skills */
+        .skills-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+        .skill { margin-bottom: 15px;}
+        .skill-info { display: flex; justify-content: space-between; margin-bottom: 8px; font-weight: 600; font-size: 15px;}
+        .bar-bg { width: 100%; height: 10px; background: #f1f5f9; border-radius: 10px; overflow: hidden;}
+        .bar-fill { height: 100%; background: linear-gradient(90deg, #38bdf8, #818cf8); border-radius: 10px; transform-origin: left; animation: fillBar 1.5s ease-out forwards;}
+        @keyframes fillBar { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    </style>
+</head>
+<body>
+    <div class="cv-wrapper">
+        <aside class="sidebar">
+            <div class="avatar-box"><div class="avatar"><i class="fas fa-user-tie"></i></div></div>
+            <h1 class="name">Carlos Mendoza</h1>
+            <p class="role">Ingeniero de Software</p>
+            
+            <div class="contact-list">
+                <div class="contact-item"><div class="icon-box"><i class="fas fa-phone"></i></div> +504 9999-8888</div>
+                <div class="contact-item"><div class="icon-box"><i class="fas fa-envelope"></i></div> cmendoza@mail.com</div>
+                <div class="contact-item"><div class="icon-box"><i class="fas fa-map-marker-alt"></i></div> Ciudad Innovación</div>
+                <div class="contact-item"><div class="icon-box"><i class="fab fa-linkedin-in"></i></div> linkedin.com/in/carlos</div>
+            </div>
+            
+            <a href="#" style="display:block; text-align:center; background:white; color:#0f172a; padding:15px; border-radius:15px; text-decoration:none; font-weight:bold; margin-top:50px; transition:0.3s;" onmouseover="this.style.background='#38bdf8'; this.style.color='white';" onmouseout="this.style.background='white'; this.style.color='#0f172a';">
+                <i class="fas fa-download"></i> Descargar PDF
+            </a>
+        </aside>
+        
+        <main class="main">
+            <h2 class="section-header"><i class="fas fa-briefcase"></i> Experiencia Laboral</h2>
+            <div class="timeline">
+                <div class="time-item">
+                    <h4>Desarrollador Full Stack Senior</h4>
+                    <div class="meta">Agencia Digital PRO | 2023 - Presente</div>
+                    <p>Arquitectura y desarrollo de aplicaciones web escalables. Liderazgo de equipo técnico y reducción de tiempos de carga en un 40% mediante optimización de bases de datos.</p>
+                </div>
+                <div class="time-item">
+                    <h4>Analista Programador</h4>
+                    <div class="meta">Tech Solutions S.A. | 2020 - 2023</div>
+                    <p>Diseño e implementación de paneles administrativos (CRMs) y APIs REST para integración con pasarelas de pago internacionales.</p>
+                </div>
+            </div>
+
+            <h2 class="section-header"><i class="fas fa-laptop-code"></i> Habilidades Clave</h2>
+            <div class="skills-grid">
+                <div>
+                    <div class="skill"><div class="skill-info"><span>JavaScript / React</span><span>95%</span></div><div class="bar-bg"><div class="bar-fill" style="width:95%"></div></div></div>
+                    <div class="skill"><div class="skill-info"><span>Node.js / Express</span><span>85%</span></div><div class="bar-bg"><div class="bar-fill" style="width:85%"></div></div></div>
+                </div>
+                <div>
+                    <div class="skill"><div class="skill-info"><span>UI / UX Design</span><span>80%</span></div><div class="bar-bg"><div class="bar-fill" style="width:80%"></div></div></div>
+                    <div class="skill"><div class="skill-info"><span>Bases de Datos (SQL)</span><span>90%</span></div><div class="bar-bg"><div class="bar-fill" style="width:90%"></div></div></div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

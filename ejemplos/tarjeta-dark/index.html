@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarjeta Dark Elegante</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Outfit:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: #050505; display: flex; justify-content: center; align-items: center; min-height: 100vh; position: relative; overflow: hidden;}
+        body::before { content: ''; position: absolute; width: 400px; height: 400px; background: radial-gradient(circle, rgba(212,175,55,0.15) 0%, transparent 70%); top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 0;}
+        
+        .card { background: linear-gradient(145deg, #1a1a1a, #0a0a0a); width: 100%; max-width: 360px; border-radius: 24px; padding: 50px 30px; text-align: center; position: relative; z-index: 1; border: 1px solid #333; box-shadow: 0 30px 60px rgba(0,0,0,0.8), inset 0 1px 0 rgba(255,255,255,0.1);}
+        
+        .avatar-border { width: 120px; height: 120px; margin: 0 auto 30px; border-radius: 50%; padding: 3px; background: linear-gradient(135deg, #d4af37, #8a7322, #000); box-shadow: 0 10px 30px rgba(212,175,55,0.2);}
+        .avatar { width: 100%; height: 100%; background: #111; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-size: 45px; color: #d4af37;}
+        
+        h1 { font-family: 'Cinzel', serif; font-size: 28px; color: #fff; letter-spacing: 3px; margin-bottom: 5px; text-transform: uppercase;}
+        .title { font-family: 'Outfit', sans-serif; color: #d4af37; font-size: 12px; text-transform: uppercase; letter-spacing: 4px; margin-bottom: 40px; }
+        
+        .links { display: flex; flex-direction: column; gap: 15px; }
+        .link-btn { font-family: 'Outfit', sans-serif; background: #111; color: #ccc; text-decoration: none; padding: 18px; border-radius: 12px; font-size: 14px; letter-spacing: 1px; text-transform: uppercase; transition: 0.4s; border: 1px solid #222; display: flex; align-items: center; justify-content: center; gap: 15px;}
+        .link-btn i { color: #d4af37; font-size: 18px; transition: 0.4s;}
+        .link-btn:hover { background: #d4af37; color: #000; border-color: #d4af37; transform: translateY(-3px); box-shadow: 0 10px 20px rgba(212,175,55,0.2);}
+        .link-btn:hover i { color: #000; }
+        
+        .social { display: flex; justify-content: center; gap: 25px; margin-top: 40px; }
+        .social a { color: #555; font-size: 22px; transition: 0.3s; }
+        .social a:hover { color: #d4af37; transform: scale(1.2); text-shadow: 0 0 10px rgba(212,175,55,0.5);}
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="avatar-border"><div class="avatar"><i class="fas fa-gem"></i></div></div>
+        <h1>Alexander</h1>
+        <p class="title">CEO & Founder</p>
+        
+        <div class="links">
+            <a href="#" class="link-btn"><i class="fab fa-whatsapp"></i> Mensaje Privado</a>
+            <a href="#" class="link-btn"><i class="fas fa-globe"></i> Sitio Corporativo</a>
+            <a href="#" class="link-btn"><i class="fas fa-map-marker-alt"></i> Sede Principal</a>
+        </div>
+        
+        <div class="social">
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fas fa-envelope"></i></a>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis XV Años Premium</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=1600') center/cover; min-height: 100vh; display: flex; justify-content: center; align-items: center; font-family: 'Outfit', sans-serif; position: relative;}
+        body::before { content: ''; position: absolute; top:0; left:0; width:100%; height:100%; background: rgba(0,0,0,0.5); backdrop-filter: blur(8px);}
+        
+        .card { background: rgba(255, 255, 255, 0.85); backdrop-filter: blur(20px); width: 100%; max-width: 450px; border-radius: 40px; padding: 60px 40px; text-align: center; position: relative; z-index: 1; box-shadow: 0 30px 60px rgba(0,0,0,0.3); border: 2px solid rgba(255,255,255,0.5);}
+        .card::after { content: ''; position: absolute; top: 15px; left: 15px; right: 15px; bottom: 15px; border: 1px solid #fbcfe8; border-radius: 30px; pointer-events: none;}
+        
+        .crown { font-size: 50px; color: #f472b6; margin-bottom: -10px; animation: float 3s infinite ease-in-out;}
+        @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+        
+        .subtitle { color: #f472b6; font-size: 14px; text-transform: uppercase; letter-spacing: 4px; margin-bottom: 20px; font-weight: 600;}
+        h1 { font-family: 'Great Vibes', cursive; font-size: 70px; color: #be185d; margin-bottom: 15px; line-height: 1; text-shadow: 2px 2px 4px rgba(190, 24, 93, 0.1);}
+        
+        .message { color: #831843; font-size: 16px; line-height: 1.8; margin-bottom: 30px; padding: 0 20px;}
+        
+        .details { display: flex; justify-content: center; gap: 30px; margin-bottom: 40px;}
+        .detail-box { text-align: center; }
+        .detail-box i { font-size: 24px; color: #f472b6; margin-bottom: 10px;}
+        .detail-box h4 { color: #831843; font-size: 16px; margin-bottom: 5px;}
+        .detail-box p { color: #9d174d; font-size: 14px;}
+        
+        .countdown { display: flex; justify-content: center; gap: 15px; margin-bottom: 40px;}
+        .time-box { background: white; width: 60px; height: 60px; border-radius: 15px; display: flex; flex-direction: column; justify-content: center; align-items: center; box-shadow: 0 10px 20px rgba(244, 114, 182, 0.2); border: 1px solid #fce7f3;}
+        .time-box span { font-size: 20px; font-weight: 800; color: #be185d; line-height: 1;}
+        .time-box small { font-size: 10px; color: #f472b6; text-transform: uppercase; font-weight: 600; margin-top: 3px;}
+        
+        .btn { display: inline-flex; align-items: center; gap: 10px; background: linear-gradient(135deg, #f472b6, #db2777); color: white; text-decoration: none; padding: 18px 40px; border-radius: 50px; font-weight: bold; font-size: 16px; transition: 0.3s; box-shadow: 0 15px 30px rgba(219, 39, 119, 0.4);}
+        .btn:hover { transform: translateY(-3px) scale(1.05); box-shadow: 0 20px 40px rgba(219, 39, 119, 0.5);}
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="crown"><i class="fas fa-crown"></i></div>
+        <div class="subtitle">Estás Invitado</div>
+        <h1>Valentina</h1>
+        <p class="message">Hay momentos en la vida que son mágicos, pero compartirlo con las personas que amo lo hace inolvidable.</p>
+        
+        <div class="details">
+            <div class="detail-box">
+                <i class="fas fa-calendar-alt"></i>
+                <h4>Fecha</h4>
+                <p>20 Nov, 2026</p>
+            </div>
+            <div class="detail-box">
+                <i class="fas fa-map-marked-alt"></i>
+                <h4>Lugar</h4>
+                <p>Salón Imperial</p>
+            </div>
+        </div>
+        
+        <div class="countdown">
+            <div class="time-box"><span>45</span><small>Días</small></div>
+            <div class="time-box"><span>12</span><small>Hrs</small></div>
+            <div class="time-box"><span>30</span><small>Min</small></div>
+        </div>
+        
+        <a href="#" class="btn"><i class="fab fa-whatsapp"></i> Confirmar Asistencia</a>
+    </div>
+</body>
+</html>

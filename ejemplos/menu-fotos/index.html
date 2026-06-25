@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú Fotográfico Premium</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: #fafafa; color: #111; font-family: 'Outfit', sans-serif; padding-bottom: 80px;}
+        
+        header { background: url('https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=1200') center/cover; height: 350px; display: flex; align-items: center; justify-content: center; position: relative; text-align: center;}
+        header::after { content: ''; position: absolute; top:0; left:0; width:100%; height:100%; background: linear-gradient(to bottom, rgba(0,0,0,0.4), rgba(0,0,0,0.8)); }
+        .hero-text { position: relative; z-index: 1; color: white;}
+        header h1 { font-family: 'Playfair Display', serif; font-size: 60px; font-style: italic; letter-spacing: 2px; margin-bottom: 10px; text-shadow: 0 4px 10px rgba(0,0,0,0.5);}
+        header p { font-size: 16px; letter-spacing: 3px; text-transform: uppercase; color: #d4af37; font-weight: 600;}
+        
+        .container { max-width: 1000px; margin: -50px auto 0; position: relative; z-index: 2; padding: 0 20px; }
+        
+        .category { background: white; border-radius: 24px; padding: 40px; box-shadow: 0 20px 40px rgba(0,0,0,0.05); margin-bottom: 40px; }
+        .category-title { font-family: 'Playfair Display', serif; font-size: 32px; color: #111; margin-bottom: 30px; text-align: center; position: relative; padding-bottom: 15px;}
+        .category-title::after { content: ''; position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: 60px; height: 3px; background: #d4af37;}
+        
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 30px; }
+        .item { background: #fff; border-radius: 16px; overflow: hidden; transition: 0.4s; cursor: pointer; border: 1px solid rgba(0,0,0,0.03);}
+        .item:hover { box-shadow: 0 20px 40px rgba(0,0,0,0.1); transform: translateY(-10px); }
+        
+        .img-wrap { height: 220px; overflow: hidden; position: relative;}
+        .img-wrap img { width: 100%; height: 100%; object-fit: cover; transition: 0.5s; }
+        .item:hover .img-wrap img { transform: scale(1.1); }
+        .badge { position: absolute; top: 15px; right: 15px; background: rgba(0,0,0,0.7); backdrop-filter: blur(5px); color: white; padding: 5px 12px; border-radius: 20px; font-size: 12px; font-weight: 800; letter-spacing: 1px;}
+        
+        .details { padding: 25px 20px; text-align: center;}
+        .details h3 { font-family: 'Playfair Display', serif; font-size: 22px; margin-bottom: 10px; color: #111;}
+        .details p { font-size: 14px; color: #666; margin-bottom: 20px; line-height: 1.6; height: 45px; overflow: hidden;}
+        .price-row { display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #eee; padding-top: 15px;}
+        .price { font-weight: 800; color: #d4af37; font-size: 22px; }
+        .add-btn { background: #111; color: white; width: 35px; height: 35px; border-radius: 50%; display: flex; align-items: center; justify-content: center; transition: 0.3s;}
+        .item:hover .add-btn { background: #d4af37; color: #000; transform: rotate(90deg);}
+    </style>
+</head>
+<body>
+    <header>
+        <div class="hero-text">
+            <h1>La Piazza</h1>
+            <p>Ristorante Italiano</p>
+        </div>
+    </header>
+    <div class="container">
+        <div class="category">
+            <h2 class="category-title">Pizzas Artesanales</h2>
+            <div class="grid">
+                <div class="item">
+                    <div class="img-wrap"><div class="badge">CHEF</div><img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800" alt="Pizza"></div>
+                    <div class="details">
+                        <h3>Margarita Di Bufala</h3>
+                        <p>Salsa de tomate San Marzano, mozzarella fresca, albahaca y aceite de oliva.</p>
+                        <div class="price-row"><div class="price">L. 250</div><div class="add-btn"><i class="fas fa-plus"></i></div></div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="img-wrap"><img src="https://images.unsplash.com/photo-1590947132387-155cc02f3212?w=800" alt="Pizza"></div>
+                    <div class="details">
+                        <h3>Pepperoni Piccante</h3>
+                        <p>Doble pepperoni artesanal, extra queso mozzarella y toque de peperoncino.</p>
+                        <div class="price-row"><div class="price">L. 280</div><div class="add-btn"><i class="fas fa-plus"></i></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="category">
+            <h2 class="category-title">Hamburguesas</h2>
+            <div class="grid">
+                <div class="item">
+                    <div class="img-wrap"><div class="badge">NUEVO</div><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800" alt="Burger"></div>
+                    <div class="details">
+                        <h3>Truffle Burger</h3>
+                        <p>Carne Angus, queso suizo, cebolla caramelizada y mayonesa de trufa negra.</p>
+                        <div class="price-row"><div class="price">L. 320</div><div class="add-btn"><i class="fas fa-plus"></i></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

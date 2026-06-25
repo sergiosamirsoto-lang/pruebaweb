@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boutique Elegance | Catálogo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Boutique Elegance</h1>
+        <p>Envíos a todo el país 🚚</p>
+    </header>
+
+    <main class="products">
+        <div class="product" data-name="Vestido Floral Verano" data-price="450">
+            <div class="img-placeholder" style="background: #fdf2f8;">👗</div>
+            <h3>Vestido Floral Verano</h3>
+            <p class="price">L. 450</p>
+            <button class="add-btn">Añadir al Carrito</button>
+        </div>
+        <div class="product" data-name="Blusa Seda Blanca" data-price="300">
+            <div class="img-placeholder" style="background: #f1f5f9;">👚</div>
+            <h3>Blusa Seda Blanca</h3>
+            <p class="price">L. 300</p>
+            <button class="add-btn">Añadir al Carrito</button>
+        </div>
+        <div class="product" data-name="Pantalón Jean Clásico" data-price="600">
+            <div class="img-placeholder" style="background: #e0f2fe;">👖</div>
+            <h3>Pantalón Jean Clásico</h3>
+            <p class="price">L. 600</p>
+            <button class="add-btn">Añadir al Carrito</button>
+        </div>
+    </main>
+
+    <div class="cart-floating" id="cartBtn">
+        🛒 Ver Pedido (<span id="cartCount">0</span>)
+    </div>
+
+    <div class="modal" id="cartModal">
+        <div class="modal-content">
+            <h2>Tu Pedido</h2>
+            <ul id="cartItems"></ul>
+            <div class="total">Total: L. <span id="cartTotal">0</span></div>
+            <button id="checkoutBtn" class="checkout-btn">Enviar Pedido por WhatsApp</button>
+            <button id="closeModal" class="close-btn">Seguir Comprando</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

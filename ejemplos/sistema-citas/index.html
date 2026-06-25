@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda Virtual | Salón</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="booking-container">
+        <h2>Agendar Cita</h2>
+        <p>1. Selecciona un servicio</p>
+        <select id="service" class="input-box">
+            <option>Corte de Cabello - L. 150</option>
+            <option>Corte y Barba - L. 250</option>
+            <option>Tinte - L. 500</option>
+        </select>
+
+        <p>2. Elige un día disponible (Próximos días)</p>
+        <div class="date-scroll">
+            <div class="date-box active">
+                <small>Lun</small>
+                <strong>12</strong>
+            </div>
+            <div class="date-box">
+                <small>Mar</small>
+                <strong>13</strong>
+            </div>
+            <div class="date-box">
+                <small>Mié</small>
+                <strong>14</strong>
+            </div>
+        </div>
+
+        <p>3. Selecciona la hora</p>
+        <div class="time-grid">
+            <div class="time-box">09:00 AM</div>
+            <div class="time-box active">10:00 AM</div>
+            <div class="time-box booked">11:00 AM</div>
+            <div class="time-box">02:00 PM</div>
+            <div class="time-box">03:00 PM</div>
+            <div class="time-box">04:00 PM</div>
+        </div>
+
+        <button class="confirm-btn">Confirmar y Agendar</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

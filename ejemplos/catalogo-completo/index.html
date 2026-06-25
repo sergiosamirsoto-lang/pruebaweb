@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo Completo Premium</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Outfit', sans-serif; }
+        body { background: #f8fafc; color: #334155; }
+        .top-banner { background: linear-gradient(90deg, #f59e0b, #d97706); color: white; text-align: center; padding: 12px; font-weight: 600; letter-spacing: 1px; font-size: 14px;}
+        header { background: white; padding: 20px 60px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 4px 20px rgba(0,0,0,0.03); position: sticky; top: 0; z-index: 10;}
+        .logo { font-size: 28px; font-weight: 800; color: #0f172a;}
+        .logo i { color: #d97706; margin-right: 10px;}
+        .search-container { flex: 1; max-width: 600px; position: relative; margin: 0 40px;}
+        .search-container input { width: 100%; padding: 15px 25px; border-radius: 50px; border: 2px solid #e2e8f0; outline: none; font-size: 16px; transition: 0.3s; background: #f8fafc;}
+        .search-container input:focus { border-color: #d97706; background: white; box-shadow: 0 5px 15px rgba(217,119,6,0.1);}
+        .search-container button { position: absolute; right: 8px; top: 8px; background: #0f172a; color: white; border: none; border-radius: 50px; padding: 8px 25px; font-weight: bold; cursor: pointer; transition: 0.3s;}
+        .search-container button:hover { background: #d97706; }
+        
+        .layout { display: flex; max-width: 1600px; margin: 40px auto; padding: 0 60px; gap: 40px;}
+        .sidebar { width: 280px; }
+        .cat-box { background: white; padding: 25px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.03); border: 1px solid #f1f5f9;}
+        .cat-box h3 { font-size: 18px; margin-bottom: 20px; color: #0f172a; display: flex; justify-content: space-between;}
+        .cat-box ul { list-style: none; }
+        .cat-box li { padding: 12px 15px; margin-bottom: 8px; border-radius: 10px; cursor: pointer; transition: 0.2s; color: #64748b; font-weight: 500;}
+        .cat-box li:hover, .cat-box li.active { background: #fffbeb; color: #d97706; font-weight: 600;}
+
+        .main { flex: 1; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 30px; }
+        .product { background: white; border-radius: 20px; padding: 20px; transition: 0.4s; position: relative; border: 1px solid #f1f5f9; box-shadow: 0 5px 15px rgba(0,0,0,0.02);}
+        .product:hover { transform: translateY(-10px); box-shadow: 0 20px 40px rgba(0,0,0,0.08); border-color: #e2e8f0;}
+        .img-wrap { height: 180px; background: #f8fafc; border-radius: 12px; margin-bottom: 20px; display: flex; justify-content: center; align-items: center; font-size: 60px; transition: 0.4s;}
+        .product:hover .img-wrap { transform: scale(1.05); }
+        .sku { font-size: 12px; color: #94a3b8; font-weight: 600; letter-spacing: 1px; margin-bottom: 5px;}
+        .name { font-size: 16px; font-weight: 600; color: #0f172a; margin-bottom: 10px; line-height: 1.4;}
+        .price { font-size: 24px; font-weight: 800; color: #d97706; margin-bottom: 20px;}
+        .btn-add { background: #f1f5f9; color: #0f172a; border: none; width: 100%; padding: 12px; border-radius: 10px; font-weight: 600; cursor: pointer; transition: 0.3s; display: flex; align-items: center; justify-content: center; gap: 8px;}
+        .product:hover .btn-add { background: #0f172a; color: white;}
+    </style>
+</head>
+<body>
+    <div class="top-banner">🔥 ENVÍO GRATIS EN PEDIDOS MAYORES A L. 5,000 🔥</div>
+    <header>
+        <div class="logo"><i class="fas fa-tools"></i> FERREMAX</div>
+        <div class="search-container">
+            <input type="text" placeholder="¿Qué material buscas hoy?">
+            <button>BUSCAR</button>
+        </div>
+        <div style="font-size: 24px; color: #0f172a;"><i class="fab fa-whatsapp"></i></div>
+    </header>
+
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="cat-box">
+                <h3>Categorías <span>+</span></h3>
+                <ul>
+                    <li class="active">Todos los productos</li>
+                    <li>Material de Construcción</li>
+                    <li>Herramientas Eléctricas</li>
+                    <li>Pinturas y Acabados</li>
+                    <li>Plomería Industrial</li>
+                    <li>Iluminación</li>
+                </ul>
+            </div>
+        </aside>
+        <main class="main">
+            <div style="display:flex; justify-content: space-between; align-items: center; margin-bottom: 30px;">
+                <h2 style="font-size: 24px; color:#0f172a;">Catálogo Completo</h2>
+                <span style="color: #64748b; font-weight: 600;">Mostrando 4 de 1,245</span>
+            </div>
+            <div class="grid">
+                <div class="product"><div class="img-wrap">🧱</div><div class="sku">SKU: MC-001</div><h4 class="name">Bloque de Concreto Estructural 6x8x16</h4><div class="price">L. 18.00</div><button class="btn-add"><i class="fab fa-whatsapp"></i> Cotizar Lote</button></div>
+                <div class="product"><div class="img-wrap">🔨</div><div class="sku">SKU: HE-145</div><h4 class="name">Martillo de Uña Curva Forjado 16oz</h4><div class="price">L. 280.00</div><button class="btn-add"><i class="fab fa-whatsapp"></i> Cotizar Lote</button></div>
+                <div class="product"><div class="img-wrap">🔌</div><div class="sku">SKU: EL-992</div><h4 class="name">Rollo Cable Cobre THHN #12</h4><div class="price">L. 1,550.00</div><button class="btn-add"><i class="fab fa-whatsapp"></i> Cotizar Lote</button></div>
+                <div class="product"><div class="img-wrap">🚰</div><div class="sku">SKU: PL-233</div><h4 class="name">Tubo PVC Hidráulico 1/2" Cédula 40</h4><div class="price">L. 95.00</div><button class="btn-add"><i class="fab fa-whatsapp"></i> Cotizar Lote</button></div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

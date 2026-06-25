@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boutique Premium</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Outfit', sans-serif; }
+        body { background: #fff; color: #111; }
+        
+        .header { text-align: center; padding: 20px; border-bottom: 1px solid #eee; font-family: 'Playfair Display', serif; font-size: 24px; letter-spacing: 5px; text-transform: uppercase;}
+        
+        .product-container { max-width: 1200px; margin: 60px auto; display: flex; gap: 60px; padding: 0 40px;}
+        
+        .gallery { width: 50%; display: flex; gap: 20px;}
+        .thumbnails { display: flex; flex-direction: column; gap: 15px; width: 80px;}
+        .thumb { width: 80px; height: 100px; background: #f8f8f8; cursor: pointer; border: 1px solid transparent; transition: 0.3s;}
+        .thumb:hover, .thumb.active { border-color: #111;}
+        .main-img { flex: 1; height: 600px; background: #f8f8f8; display: flex; justify-content: center; align-items: center; font-size: 150px;}
+        
+        .info { width: 50%; padding-top: 20px;}
+        .brand { font-size: 13px; color: #888; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 15px;}
+        h1 { font-family: 'Playfair Display', serif; font-size: 45px; margin-bottom: 20px; line-height: 1.1;}
+        .price { font-size: 28px; font-weight: 600; margin-bottom: 30px;}
+        .desc { color: #555; line-height: 1.8; margin-bottom: 40px; font-size: 15px;}
+        
+        .option-title { font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 15px;}
+        
+        .sizes { display: flex; gap: 15px; margin-bottom: 40px;}
+        .size-btn { width: 50px; height: 50px; display: flex; justify-content: center; align-items: center; border: 1px solid #ddd; background: white; cursor: pointer; font-weight: 600; transition: 0.3s;}
+        .size-btn:hover, .size-btn.active { border-color: #111; background: #111; color: white;}
+        
+        .colors { display: flex; gap: 15px; margin-bottom: 50px;}
+        .color-btn { width: 40px; height: 40px; border-radius: 50%; border: 2px solid transparent; cursor: pointer; position: relative; outline: 2px solid transparent; outline-offset: 3px;}
+        .color-btn.active { outline-color: #111;}
+        
+        .action-row { display: flex; gap: 20px;}
+        .add-btn { flex: 1; background: #111; color: white; border: none; padding: 20px; font-size: 16px; font-weight: 600; text-transform: uppercase; letter-spacing: 2px; cursor: pointer; transition: 0.3s;}
+        .add-btn:hover { background: #333; }
+        .wish-btn { width: 60px; height: 60px; display: flex; justify-content: center; align-items: center; border: 1px solid #ddd; font-size: 20px; cursor: pointer; transition: 0.3s;}
+        .wish-btn:hover { border-color: #111;}
+        
+        @media (max-width: 900px) { .product-container { flex-direction: column; } .gallery, .info { width: 100%; } .main-img { height: 400px; } }
+    </style>
+</head>
+<body>
+    <div class="header">Elegance</div>
+    
+    <div class="product-container">
+        <div class="gallery">
+            <div class="thumbnails">
+                <div class="thumb active"></div>
+                <div class="thumb"></div>
+                <div class="thumb"></div>
+            </div>
+            <div class="main-img">👗</div>
+        </div>
+        
+        <div class="info">
+            <div class="brand">Colección Otoño</div>
+            <h1>Vestido de Seda Premium</h1>
+            <div class="price">L. 2,400.00</div>
+            <p class="desc">Confeccionado con la más fina seda italiana, este vestido destaca por su caída impecable y diseño minimalista. Ideal para eventos de noche o galas exclusivas. Corte asimétrico y espalda descubierta.</p>
+            
+            <div class="option-title">Seleccionar Talla</div>
+            <div class="sizes">
+                <div class="size-btn">XS</div>
+                <div class="size-btn active">S</div>
+                <div class="size-btn">M</div>
+                <div class="size-btn">L</div>
+            </div>
+            
+            <div class="option-title">Color</div>
+            <div class="colors">
+                <div class="color-btn active" style="background: #111;"></div>
+                <div class="color-btn" style="background: #9d174d;"></div>
+                <div class="color-btn" style="background: #064e3b;"></div>
+            </div>
+            
+            <div class="action-row">
+                <button class="add-btn"><i class="fab fa-whatsapp"></i> Comprar por WhatsApp</button>
+                <button class="wish-btn"><i class="far fa-heart"></i></button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

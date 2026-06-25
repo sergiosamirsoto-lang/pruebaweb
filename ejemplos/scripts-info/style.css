@@ -1,0 +1,8 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: sans-serif; }
+body { background: #111827; display: flex; justify-content: center; align-items: center; min-height: 100vh; color: #f9fafb; }
+.card { background: #1f2937; padding: 40px; border-radius: 16px; border: 1px solid #374151; max-width: 500px; width: 100%; }
+h1 { color: #10b981; margin-bottom: 10px; font-size: 24px; }
+p { color: #9ca3af; margin-bottom: 30px; line-height: 1.5; }
+.feature { background: #374151; padding: 20px; border-radius: 8px; margin-bottom: 15px; border-left: 4px solid #10b981; }
+.feature h3 { font-size: 16px; color: #f9fafb; margin-bottom: 5px; }
+.feature p { margin-bottom: 0; font-size: 14px; }
